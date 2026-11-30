@@ -1,4 +1,4 @@
-Topics:
-Wireshark: Capturing Network Traffic,flags.
-2. Commands through Wireshark:- ip.addr,ip.dst,ip.src,tcp.port,udp.port,SSH,etc.
-3. Also check frame length,http,https analysis,etc.
+Linux Terminal – Shell Basics & Redirection
+●	Learned about standard input, output, and error streams in the Linux shell.
+●	Practiced using redirection operators (>, >>, <) and piping (|) between commands.
+●	Explored basic shell scripting concepts: writing and executing a simple .sh script.
